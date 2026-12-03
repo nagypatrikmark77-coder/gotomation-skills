@@ -1,0 +1,10 @@
+{
+  "name": "ai-szag",
+  "description": "Kiszedi az AI-szagot magyar szövegekből úgy, hogy a tartalom nem változik.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Gotomation"
+  },
+  "license": "MIT",
+  "skills": "./skills/"
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "gotomation",
+  "owner": {
+    "name": "Gotomation"
+  },
+  "description": "A Gotomation adventi naptár skilljei, magyarul.",
+  "plugins": [
+    {
+      "name": "patrik-skilljei",
+      "source": "./plugins/patrik-skilljei",
+      "description": "Patrik saját, élesben használt skilljei: kikérdezés, Murphy-teszt, heti áttekintés, átadó dokumentum, email-válasz.",
+      "license": "MIT"
+    },
+    {
+      "name": "ai-szag",
+      "source": "./plugins/ai-szag",
+      "description": "Kiszedi az AI-szagot magyar szövegekből úgy, hogy a tartalom nem változik.",
+      "license": "MIT"
+    },
+    {
+      "name": "masodik-agy",
+      "source": "./plugins/masodik-agy",
+      "description": "Saját második agy egy Obsidian-mappában: feldolgozás, keresés, heti áttekintés, magyarul.",
+      "license": "MIT"
+    },
+    {
+      "name": "ev-vegi-penzugy",
+      "source": "./plugins/ev-vegi-penzugy",
+      "description": "Év végi pénzügyi áttekintés a saját kimenő számlákból (Billingo, Számlázz.hu, NAV-export).",
+      "license": "MIT"
+    },
+    {
+      "name": "evzaro",
+      "source": "./plugins/evzaro",
+      "description": "Évzáró és a következő év első 90 napjának terve a saját jegyzetekből.",
+      "license": "MIT"
+    }
+  ]
+}

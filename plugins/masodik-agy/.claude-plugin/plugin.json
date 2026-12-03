@@ -1,0 +1,10 @@
+{
+  "name": "masodik-agy",
+  "description": "Saját második agy egy Obsidian-mappában: feldolgozás, keresés, heti áttekintés, magyarul.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Gotomation"
+  },
+  "license": "MIT",
+  "skills": "./skills/"
+}
